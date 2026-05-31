@@ -2,6 +2,17 @@
 Puheng Li, James Zou, and Linjun Zhang
 https://arxiv.org/abs/2211.15072
 
+> ⚠️ This is the **original FaiREE flat-script reference** (ICLR 2023). The
+> active FaiREE-with-missing-data extension lives in sister repo
+> [`yulinl2/fairee-experiment`](https://github.com/yulinl2/fairee-experiment)
+> on branch `claude/recover-dev-intent-eQY0u`. See
+> [TLDR.md](https://github.com/yulinl2/fairee-experiment/blob/claude/recover-dev-intent-eQY0u/TLDR.md)
+> for the 90-second overview, the
+> [decision board](https://yulinl2.github.io/fairee-board/) for the
+> work-item state, and
+> [GLOSSARY.md](https://github.com/yulinl2/fairee-experiment/blob/claude/recover-dev-intent-eQY0u/GLOSSARY.md)
+> if you need to decode acronyms.
+
 
 For FaiREE with Equality of Opportunity, run FaiREE_EOO.py
 For FaiREE with Equalized Odds, first run gen.py and then FaiREE_EO.py
